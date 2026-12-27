@@ -1,0 +1,30 @@
+质量一致性|consistent:一致的|variation:波动|batch:批次|specification:规格|acceptance criteria:接收准则|The results are consistent across batches.|不同批次的结果保持一致。
+审核准备|audit:审核|evidence:证据|procedure:程序|compliance:合规|scope:范围|We have prepared the evidence for the audit.|我们已准备好审核证据。
+纠正措施|root cause:根本原因|corrective action:纠正措施|effectiveness:有效性|investigation:调查|recurrence:再次发生|We need to verify the effectiveness of the corrective action.|我们需要验证纠正措施的有效性。
+追溯管理|traceability:可追溯性|lot number:批号|record:记录|raw material:原材料|identifier:标识符|Each lot can be traced back to its raw materials.|每批产品均可追溯至原材料。
+供应商管理|supplier:供应商|qualification:资质确认|assessment:评价|agreement:协议|performance:绩效|We assess supplier performance regularly.|我们定期评价供应商绩效。
+风险管理|hazard:危害|severity:严重度|probability:概率|mitigation:缓解措施|residual risk:剩余风险|We evaluate the residual risk after mitigation.|我们在采取缓解措施后评价剩余风险。
+日常交流|schedule:日程|available:有空的|convenient:方便的|appointment:预约|reschedule:重新安排|Would it be convenient to reschedule our meeting?|重新安排会议方便吗？
+过程验证|validation:确认|verification:验证|protocol:方案|parameter:参数|deviation:偏差|The process parameters are defined in the protocol.|工艺参数在方案中明确规定。
+检验管理|inspection:检验|sampling:抽样|defect:缺陷|measurement:测量|calibration:校准|The measuring equipment is calibrated regularly.|测量设备定期校准。
+不合格品|nonconformity:不符合|disposition:处置|segregation:隔离|rework:返工|concession:让步|Nonconforming products must be identified and segregated.|不合格品必须标识并隔离。
+客诉调查|complaint:投诉|failure mode:失效模式|returned sample:退回样品|trend:趋势|feedback:反馈|We are investigating the reported failure mode.|我们正在调查报告的失效模式。
+法规沟通|regulatory requirement:法规要求|submission:申报|approval:批准|applicable:适用的|transition:过渡|We have identified the applicable regulatory requirements.|我们已识别适用的法规要求。
+设计开发|design input:设计输入|design output:设计输出|requirement:要求|review:评审|usability:可用性|The design outputs must meet the design inputs.|设计输出必须满足设计输入。
+会议交流|agenda:议程|clarify:澄清|summarize:总结|alignment:达成一致|follow-up:跟进|Could you clarify the next steps?|你能明确下一步行动吗？
+冠脉介入|stent:支架|balloon catheter:球囊导管|guidewire:导丝|lesion:病变|deployment:释放|The stent deployment was evaluated during testing.|测试中评价了支架释放。
+影像技术|ultrasound:超声|transducer:换能器|artifact:伪影|resolution:分辨率|pullback:回撤|We observed an artifact during the pullback.|我们在回撤过程中观察到伪影。
+失效分析|fracture:断裂|leakage:泄漏|delamination:分层|deformation:变形|dislodgement:脱载|The investigation focused on possible stent dislodgement.|调查重点关注可能的支架脱载。
+灭菌管理|sterilization:灭菌|bioburden:初始污染菌|residue:残留|load:装载|sterility:无菌状态|The sterilization load must be documented.|灭菌装载必须记录。
+设备管理|maintenance:维护|downtime:停机时间|malfunction:故障|overheating:过热|power supply:电源|We are evaluating the cause of the malfunction.|我们正在评价故障原因。
+数据分析|baseline:基线|correlation:相关性|outlier:异常值|distribution:分布|threshold:阈值|Correlation does not necessarily establish causation.|相关性不一定能证明因果关系。
+生活口语|recommend:推荐|reservation:预订|receipt:收据|refund:退款|preference:偏好|Could I have a receipt, please?|请给我一张收据好吗？
+变更控制|change control:变更控制|impact:影响|implementation:实施|authorization:授权|revision:修订|We assess the impact before implementing the change.|我们在实施变更前评价影响。
+转产管理|technology transfer:技术转移|readiness:就绪状态|milestone:里程碑|capacity:产能|handover:交接|The transfer plan includes key milestones.|转产计划包含关键里程碑。
+质量成本|yield:良率|scrap:报废|efficiency:效率|cost reduction:降本|productivity:生产率|We aim to improve yield without compromising quality.|我们旨在不牺牲质量的前提下提高良率。
+管理汇报|priority:优先事项|objective:目标|resource:资源|accountability:责任归属|achievement:成果|Our priority is to address the major quality risks.|我们的优先事项是应对主要质量风险。
+国际沟通|concern:顾虑|expectation:期望|commitment:承诺|deadline:截止日期|deliverable:交付成果|We will confirm the deadline after reviewing the scope.|我们将在评审范围后确认截止日期。
+上市后监督|surveillance:监督|adverse event:不良事件|reportability:可报告性|signal:信号|recall:召回|We evaluate whether the event is reportable.|我们评价该事件是否需要报告。
+软件与系统|configuration:配置|access control:访问控制|integrity:完整性|backup:备份|version:版本|Access control helps protect data integrity.|访问控制有助于保护数据完整性。
+谈判与协作|negotiate:谈判|alternative:替代方案|feasible:可行的|constraint:限制|consensus:共识|We need to find a feasible alternative.|我们需要找到可行的替代方案。
+综合复盘|justify:论证|demonstrate:证明|ensure:确保|address:处理|sustain:维持|We need to demonstrate that the improvements can be sustained.|我们需要证明改进能够持续。
